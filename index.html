@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor Universal - Trabalho Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Conversor de Unidades</h1>
+        <p>Converta temperaturas e medidas de forma rápida e precisa</p>
+    </header>
+
+    <main>
+        <section class="conversor-container" aria-labelledby="titulo-form">
+            <h2 id="titulo-form">Dados para Conversão</h2>
+           
+            <form id="form-conversor" novalidate>
+                <div class="campo-grupo">
+                    <label for="categoria">Categoria:</label>
+                    <select id="categoria" name="categoria">
+                        <option value="temperatura">Temperatura</option>
+                        <option value="comprimento">Comprimento</option>
+                    </select>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="valor-entrada">Valor a converter:</label>
+                    <input type="number" id="valor-entrada" name="valor-entrada" placeholder="Ex: 25" step="any" required>
+                    <span id="mensagem-erro" class="erro" aria-live="polite"></span>
+                </div>
+
+                <div class="unidades-grid">
+                    <div class="campo-grupo">
+                        <label for="unidade-origem">De:</label>
+                        <select id="unidade-origem" name="unidade-origem"></select>
+                    </div>
+
+                    <div class="campo-grupo">
+                        <label for="unidade-destino">Para:</label>
+                        <select id="unidade-destino" name="unidade-destino"></select>
+                    </div>
+                </div>
+
+                <div class="botoes-grupo">
+                    <button type="submit" id="btn-converter">Converter</button>
+                    <button type="button" id="btn-limpar" class="secundario">Limpar</button>
+                </div>
+            </form>
+
+            <article class="resultado-box" aria-live="polite">
+                <h3>Resultado:</h3>
+                <p id="texto-resultado">Insira um valor e clique em converter.</p>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>Projeto Prático de Desenvolvimento Web &copy; 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
